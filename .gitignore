@@ -1,0 +1,30 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OAuth credentials and local config
+credentials.json
+token.json
+.env
+recipient.local.txt
+
+# Private/demo media
+Snapshots/*.jpg
+Snapshots/*.jpeg
+Snapshots/*.png
+Snapshots/*.mp4
+Snapshots/*.mov
+Snapshots/*.webm
+
+# Generated model artifacts
+*.joblib
+
+# OS/editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
