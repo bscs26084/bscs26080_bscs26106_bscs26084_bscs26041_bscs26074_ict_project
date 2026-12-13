@@ -1,0 +1,63 @@
+{
+  "source": "Synthetic rule-labelled combinations, NOT real kidnapping data",
+  "rows": 96,
+  "train_rows": 72,
+  "test_rows": 24,
+  "accuracy": 0.9583333333333334,
+  "labels": [
+    "normal",
+    "verify",
+    "urgent_review"
+  ],
+  "confusion_matrix": [
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      6,
+      0
+    ],
+    [
+      0,
+      0,
+      16
+    ]
+  ],
+  "classification_report": {
+    "normal": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "verify": {
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "f1-score": 0.9230769230769231,
+      "support": 6.0
+    },
+    "urgent_review": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 16.0
+    },
+    "accuracy": 0.9583333333333334,
+    "macro avg": {
+      "precision": 0.9523809523809524,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8632478632478633,
+      "support": 24.0
+    },
+    "weighted avg": {
+      "precision": 0.9642857142857143,
+      "recall": 0.9583333333333334,
+      "f1-score": 0.952991452991453,
+      "support": 24.0
+    }
+  },
+  "sklearn_version": "1.8.0"
+}
