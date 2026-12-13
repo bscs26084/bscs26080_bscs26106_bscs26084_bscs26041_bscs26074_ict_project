@@ -16,7 +16,9 @@ GuardianAI is a classroom prototype that demonstrates a school-safety workflow u
 
 ## Project package
 
-The full source package is available in `GuardianAI_Public_GitHub_Package.zip`. Extract it into a normal writable folder before running the project. It contains the Python server, model, synthetic dataset, HTML/CSS/JavaScript dashboard, tests, Windows launch scripts, Gmail OAuth setup helper, and detailed documentation.
+The cleaned project archive, `GuardianAI_Public_GitHub_Package_CLEAN.zip`, has been prepared separately for this repository. It contains the Python server, model, synthetic dataset, HTML/CSS/JavaScript dashboard, tests, Windows launch scripts, Gmail OAuth setup helper, and detailed documentation.
+
+**Repository upload status:** The README and `.gitignore` are committed here. The project archive still needs to be uploaded to this repository using GitHub's **Add file → Upload files** option. The archive contains a top-level `GuardianAI/` folder.
 
 ## Technologies
 
@@ -29,7 +31,7 @@ The full source package is available in `GuardianAI_Public_GitHub_Package.zip`. 
 ## Windows quick start
 
 1. Install Python 3.10 or newer (Python 3.11/3.12 recommended).
-2. Download and extract `GuardianAI_Public_GitHub_Package.zip`.
+2. Extract the project archive into a normal writable folder.
 3. For dashboard-only mode, run `START_WINDOWS.bat` from the extracted `GuardianAI` folder.
 4. For optional email notifications, follow the Gmail API OAuth instructions in `GuardianAI/README.md`, configure the local recipient file, and run `START_GMAIL_OAUTH.bat`.
 5. Open `http://127.0.0.1:8000` in Chrome or Edge. Keep the terminal open while using the dashboard.
